@@ -111,7 +111,7 @@ def faq_items(meta):
         ("What’s the data source, and how current is it?",
          'The Steam Games Dataset by FronkonGames (published on Kaggle). Review counts and ratings reflect that dataset snapshot.'),
         ("Who made this, and how should I cite it?",
-         'Built by <b>Michael Nocito</b>, a data analyst. You can cite it as '
+         'Built by <b>Michael Nocito</b>, an implementation analyst. You can cite it as '
          '“Steam Hidden Gems (Michael Nocito, 2026), michaelnocito.github.io/steam-hidden-gems-list”. '
          'The underlying review and ownership figures come from the FronkonGames Steam dataset.'),
     ]
@@ -132,7 +132,7 @@ def build_jsonld(meta, games, items):
         "@id": AUTHOR_URL + "/#michaelnocito",
         "name": "Michael Nocito",
         "url": AUTHOR_URL,
-        "jobTitle": "Data Analyst",
+        "jobTitle": "Implementation Analyst",
     }
 
     def game_node(g):

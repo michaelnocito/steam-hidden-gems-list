@@ -41,4 +41,4 @@ Runs in local **preview mode** out of the box (votes stored per-browser). See
 ---
 
 Data: Steam Games Dataset by FronkonGames (Kaggle). Built by
-[Michael Nocito](https://michaelnocito.github.io), data analyst.
+[Michael Nocito](https://michaelnocito.github.io), implementation analyst.
