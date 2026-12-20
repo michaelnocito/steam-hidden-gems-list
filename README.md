@@ -14,7 +14,7 @@ hidden gem**.
 - **This repo** — the fun, public-facing list. Static single-page site.
 - **[steam-hidden-gems](https://github.com/michaelnocito/steam-hidden-gems)** — the
   *how*: the SQL, the 125,000-game dataset, the real-world data bug that had to be
-  fixed first, and how the results were validated. That's the analyst story; this
+  fixed first, and how the results were validated. That's the methodology story; this
   is the showcase.
 
 ## How the list was built (short version)
