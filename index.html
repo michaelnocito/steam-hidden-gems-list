@@ -4416,6 +4416,31 @@ thead th{background:var(--card2)}
 /* reduced motion v01 (2026-12-21): no card tilt and no 3D art hover motion when the visitor asks for less motion, even if the setting changes after the page loads. */
 @media (prefers-reduced-motion:reduce){html [data-tilt],html [data-sm-tilt],html a.tool[style*="perspective"],html .art3d{transform:none!important}}
 </style><!-- soft-modern:end -->
+<style id="header-fit">
+/* header fit v01 (2026-12-26): the list shows on arrival. Same header, less height; how an item qualifies opens with one tap. */
+header.hero{padding:16px 20px 14px}
+.hero .smart{margin:0 0 6px!important}
+.hero .smart img{width:44px!important;height:44px!important}
+.hero .eyebrow{margin-bottom:10px}
+.hero h1{font-size:clamp(32px,5vw,48px);margin-bottom:8px}
+.hero p.sub{font-size:clamp(15px,1.6vw,18px);margin-bottom:12px;max-width:760px}
+.stats{gap:10px;margin:4px auto}
+.stat{padding:8px 16px;min-width:0}
+.stat .num{font-size:20px}
+details.method{margin-top:12px;padding:0 20px!important}
+details.method>summary{display:flex;align-items:center;justify-content:center;gap:8px;min-height:44px;cursor:pointer;font-weight:700;color:#fff;list-style:none}
+details.method>summary::-webkit-details-marker{display:none}
+details.method>summary::after{content:"";width:8px;height:8px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translate(-2px,-2px)}
+details.method[open]>summary::after{transform:rotate(-135deg)}
+details.method[open]{padding-bottom:16px!important}
+@media (max-width:560px){
+  header.hero{padding:10px 14px 10px}
+  .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+  .stat{padding:8px 4px}
+  .stat .num{font-size:16px}
+  .stat .lbl{font-size:12px;line-height:1.25;letter-spacing:0;text-transform:none}
+}
+</style>
 </head>
 <body>
 <a class="sn-skip" href="#main">Skip to content</a>
@@ -4433,9 +4458,8 @@ thead th{background:var(--card2)}
       <div class="stat"><div class="num">95%+</div><div class="lbl">Positive minimum</div></div>
       <div class="stat"><div class="num">2,000+</div><div class="lbl">Reviews minimum</div></div>
     </div>
-    <div class="method">
-      <b>How a game qualifies:</b> <span class="crit">2,000+ reviews, 95%+ positive, priced ≤ $20, and a small audience (20k–200k owners)</span> — highly rated, cheap, and genuinely under the radar. 175 games cleared the raw filter; 9 turned out to have corrupted or duplicate owner data (Steam mega-hits mislabeled as tiny), so I removed them. <b>Here are all 166 real ones,</b> ranked by rating. The top picks have a short write-up; the rest are the raw results. <b>Think a rating is wrong?</b> Vote on each one.
-    </div>
+    <details class="method"><summary>How a game qualifies</summary> <span class="crit">2,000+ reviews, 95%+ positive, priced ≤ $20, and a small audience (20k–200k owners)</span> — highly rated, cheap, and genuinely under the radar. 175 games cleared the raw filter; 9 turned out to have corrupted or duplicate owner data (Steam mega-hits mislabeled as tiny), so I removed them. <b>Here are all 166 real ones,</b> ranked by rating. The top picks have a short write-up; the rest are the raw results. <b>Think a rating is wrong?</b> Vote on each one.
+    </details>
   </div>
 </header>
 
